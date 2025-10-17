@@ -1,0 +1,100 @@
+# Byte-compiled / optimized / DLLs
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+pip-log.txt.*
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Python tooling / caches
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+.pytest_cache/
+.mypy_cache/
+
+# IDE/editor
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+
+# Secrets / env
+.env
+.env.* 
+secrets.*
+credentials.*
+*.pem
+*.key
+
+# Logs and databases
+*.log
+*.sqlite3
+*.db
+
+# Selenium / browser drivers
+chromedriver
+chromedriver.exe
+geckodriver
+geckodriver.exe
+drivers/
+
+# Generated data / outputs (adjust if you want to track some CSVs)
+*_jobs.csv
+jobs.csv
+data_*.csv
+promotions_jobs.csv
+kyc_campaign_jobs.csv
+data_entry_jobs.csv
+
+# Other
+*.bak
+*.tmp
+*.swp
+*.orig
+
+# pip / wheel
+pip-wheel-metadata/
+*.whl
+wheelhouse/
